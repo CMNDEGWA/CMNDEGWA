@@ -3,7 +3,7 @@
 ## About
 
 Hi there!,
-I'm a computer, developer and data engineer with a strong foundation in building robust software solutions and uncovering insights through data. I enjoy tackling complex challenges, optimizing workflows and creating functional, scalable applications. 
+I'm a computer and data engineer with a strong foundation in building software solutions and uncovering insights through data. I enjoy tackling complex challenges, optimizing workflows and creating functional applications.
 
 Throughout my journey, I have improved my ability to design clean code, work with various databases and bridge the gap between software engineering and data-driven problem-solving. Whether I am building back-end systems, analyzing datasets, or exploring new technologies, I am driven by curiosity and a commitment to continuous learning.
 
@@ -34,6 +34,7 @@ My CV is available upon request. [Portfolio Website](https://cmndegwa.github.io/
 In this section, you will find a selection (dropdown buttons) of projects highlighting the technology stacks and methodologies I use to solve real-world problems.
 
 ## E-Commerce Store Website
+
 <details open>
 <summary>
 De-commerce
@@ -41,14 +42,15 @@ De-commerce
 
 [De-commerce](https://github.com/CMNDEGWA/De-commerce)
 
-**Goal** 
+**Goal**
 
 To build a complete online shopping experience where customers can browse products, add them to a cart, place orders and manage their profile. Admins can manage inventory and order operations from a dedicated dashboard.
 
-**Description** 
+**Description**
 
 This project combines a Django REST API backend with a VUE.js frontend to deliver a modern robust store.
 Customers can:
+
 - View product listings,
 - Filter by category,
 - Inspect product details,
@@ -77,15 +79,17 @@ Vue 3 and Bootstrap, Pillow for image handling.
 
 A working digital e-commerce store with a robust sepaaration between frontend user experience and backend logic.
 It supports:
-  - Pulblic browsing,
-  - Authenticated shopping,
-  - Order tracking,
-  - Admin-side product management,
-  - Bulk CSV/JSON imports,
-  - Single-product creation.
+
+- Pulblic browsing,
+- Authenticated shopping,
+- Order tracking,
+- Admin-side product management,
+- Bulk CSV/JSON imports,
+- Single-product creation.
 </details>
 
 ## Inventory Management System
+
 <details>
 <summary>
 IMS
@@ -93,7 +97,7 @@ IMS
 
 [`IMS`](https://github.com/CMNDEGWA/SQL/tree/main/IMS)
 
-**Goal** 
+**Goal**
 
 To build and learn core database concepts through practical, hands-on projects that will improve my understanding of; designing relational schemas, enforcing data integrity, writing SQL queries for reporting and analytics, building database-backed applications and analyzing database health and performance.
 
@@ -119,9 +123,11 @@ HTML, CSS and Javascript.
 **Results**
 
 An Inventory Management SYstem (IMS) that tracks stock movements safely and presents data through a Django Web Dashboard.
+
 </details>
 
 ## Privacy Bash Script
+
 <details>
 <summary>
 pbash
@@ -129,17 +135,18 @@ pbash
 
 [`pbash`](https://github.com/CMNDEGWA/SQL/tree/main/IMS)
 
-**Goal** 
+**Goal**
 
-To assist Linux Operating System users improve personal privacy and digital hygiene by automating common privacy actions such as; 
-  - Removing personal data,
-  - Tightening permissions,
-  - Clearing caches,
-  - Reducing device tracking.
+To assist Linux Operating System users improve personal privacy and digital hygiene by automating common privacy actions such as;
+
+- Removing personal data,
+- Tightening permissions,
+- Clearing caches,
+- Reducing device tracking.
 
 **Description**
 
-This project is a Bash privacy toolkit designed to make Linux security and privacy tasks easier to perform without requiring a large or complex application stack. 
+This project is a Bash privacy toolkit designed to make Linux security and privacy tasks easier to perform without requiring a large or complex application stack.
 It focuses on practical everyday tasks.
 
 **Skills**
@@ -159,9 +166,11 @@ iproute2 for MAC changes.
 **Results**
 
 A privacy suite built on bash, that gives a user a graphical tool for performing privacy hardening tasks all in a single place. It is lightweight, easy to run and understand and usable on Linux systems.
+
 </details>
 
 ## Data Visualizer - Excel
+
 <details>
 <summary>
 Data Visualizer - Excel
@@ -169,19 +178,20 @@ Data Visualizer - Excel
 
 [`Data Visualier - Excel`](https://github.com/CMNDEGWA/Data-Visualizer-Web-Application)
 
-**Goal** 
+**Goal**
 
 To provide a data analyst/officer a platform that can ingest Excel workbooks with consistent and inconsistent sheet layouts and column names, analyse and arrange the data and display the Excel full information through a dashboard.
 
 **Description**
 
 This project is a Django application designed for Excel workbook processing:
-  - Users upload Excel files.
-  - The system inpects the worksheets and headers dynamically.
-  - Maps source columns to standardized fields.
-  - Validates and cleans records.
-  - Calculates Key Metrics.
-  - Displays the results in a responsive dashboard.
+
+- Users upload Excel files.
+- The system inpects the worksheets and headers dynamically.
+- Maps source columns to standardized fields.
+- Validates and cleans records.
+- Calculates Key Metrics.
+- Displays the results in a responsive dashboard.
 
 It is built to handle varied data structures without needing a anew schema for every file.
 
@@ -206,8 +216,10 @@ Charts by Chart,js
 
 A data visualization workflow that can process incomplete or inconsistent Excel files, identify relevanr sheets and columns automatically, highlight missing or invalid data and generate summary insights through a dashboard.
 It improves data usability by turning raw spreadsheet input into cleaner, structured and actionable business information
+
 </details>
 
 ## Contact
+
 - GitHub: [@CMNDEGWA](https://github.com/CMNDEGWA)
 - Email: muthunguclintn@gmail.com
